@@ -1,0 +1,19 @@
+{
+  "name": "xkmeeting",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "server"
+  ],
+  "trustedDependencies": ["mediasoup"],
+  "scripts": {
+    "dev": "bun run server/src/index.ts",
+    "cert": "bash scripts/gen-cert.sh",
+    "sync-lib": "bash scripts/sync-lib.sh",
+    "build-worker": "bash scripts/build-worker.sh",
+    "postinstall": "bash scripts/build-worker.sh"
+  },
+  "dependencies": {
+    "mediasoup-client": "3.7.16"
+  }
+}

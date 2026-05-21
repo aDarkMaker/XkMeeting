@@ -1,0 +1,17 @@
+{
+  "cSpell.words": [
+    "addext",
+    "errback",
+    "ifaces",
+    "inputmode",
+    "Joinee",
+    "keyout",
+    "maxlength",
+    "mediasoup",
+    "newkey",
+    "playsinline",
+    "transportclose",
+    "xkmeeting"
+],
+  "cSpell.ignorePaths": ["server/node_modules/**", "*.lock"]
+}
